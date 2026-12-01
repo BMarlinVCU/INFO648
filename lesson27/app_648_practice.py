@@ -20,7 +20,7 @@ columns = [
 df = df[columns]
 
 # A simple filter
-contract = st.selectbox("Contract", ["Month-to-month", "One year", "Two year"])
+contract = st.selectbox("Contract", df["Contract"].unique())
 
 filtered = df[df["Contract"] == contract]
 
