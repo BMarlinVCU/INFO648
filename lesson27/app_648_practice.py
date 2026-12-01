@@ -4,7 +4,7 @@ import streamlit as st
 st.title("Telco Customer Churn")
 
 # Load the data
-df = pd.read_csv("Telco_customer_churn.csv")
+df = pd.read_csv("lesson27/Telco_customer_churn.csv")
 
 columns = [
     "CustomerID",
